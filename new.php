@@ -10,8 +10,9 @@
    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+<h3>Performing basic Operations with PHP and MySQL</h3>
 <?php
+
 $conn = mysqli_connect("localhost", "root", "", "basic");
 
 if (!$conn) {
@@ -78,7 +79,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 $result = mysqli_query($conn, "SELECT * FROM users");
 ?>
 
-<form action=new.php method="post"">
+<form action=new.php method="post">
     <input type="hidden" name="update_id" value="<?php echo $update_id; ?>">
 
     <div class="form-group">
